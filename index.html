@@ -108,8 +108,8 @@ if (q.get('db'))   store.set('db', q.get('db'));
 if (q.get('room')) store.set('room', q.get('room'));
 
 const cfg = {
-  db: (store.get('db') || '').replace(/\/+$/, ''),
-  room: store.get('room') || '',
+  db: (store.get('db') || 'https://monitor-f7647-default-rtdb.asia-southeast1.firebasedatabase.app').replace(/\/+$/, ''),
+  room: store.get('room') || '9cfc7160c8e6c479',
   limit: Math.max(10, +(store.get('limit') || 20))
 };
 
