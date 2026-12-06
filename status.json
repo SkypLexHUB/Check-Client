@@ -1,0 +1,11 @@
+{
+  "client_id": "client-01",
+  "username": "PlayerName",
+  "place_id": 0,
+  "fps": 60,
+  "health": 100,
+  "max_health": 100,
+  "position": "0.0, 0.0, 0.0",
+  "screenshot_url": "https://via.placeholder.com/800x450?text=No+Screenshot",
+  "last_seen": 1733472000
+}
